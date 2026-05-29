@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "useruync",
+        "uuid": 1383242,
+        "checksum": "q4ndtk"
+    },
+    "settings": {
+        "retries": 1,
+        "enabled": true,
+        "mode": "debug"
+    }
+}
